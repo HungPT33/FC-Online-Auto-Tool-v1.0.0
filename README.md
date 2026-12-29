@@ -10,8 +10,9 @@ Dự án cung cấp giao diện tiếng Việt, nhận diện thông tin hiển 
 
 | Phiên bản | Môi trường | Link dự phòng OneDrive |
 | :--- | :--- | :--- |
-| Windows ARM64 (AArch64) | Windows 11 ARM, ví dụ Parallels trên Mac Apple Silicon | [Tải ARM64](https://1drv.ms/u/c/053633849392a133/IQCkQOkqeKMZSbvCl9hN_HtzAYQ5DBZa5LI2L5nyLD3UFpE?e=Qt1QX3) |
-| Windows x64 (x86-64) | Windows 64-bit trên CPU Intel/AMD | [Tải x64](https://1drv.ms/u/c/053633849392a133/IQAqhl1BLlJiQYAty7hkxW1UAR6Ve1EECRgARyh41VQJbVQ?e=ZXDMGh) |
+| Windows ARM64 (AArch64) | Windows 11 ARM, ví dụ Parallels trên Mac Apple Silicon | [Tải ARM64](https://1drv.ms/u/c/053633849392a133/IQACLqZH4hidRaOynnfdytAUAVRoUc_EHx2QUOXu7YPx7NY?e=ksu4gk) |
+| Windows 64 Bit (x64) | Windows 64-bit trên CPU Intel/AMD | [Tải x64](https://1drv.ms/u/c/053633849392a133/IQDB6TvFkGMKRbgGORuf3rohAQVV5nQV0r1JawVppQ5sHDk?e=XcDcDt) |
+| Windows 32 Bit (x86) | Windows 64-bit trên CPU Intel/AMD | [Tải x32](https://1drv.ms/u/c/053633849392a133/IQBOPtJB77pKT7PaXckSlzkiAfs7WkgvVT_uPKjHUiAkKgM?e=j0HtSv) |
 
 Mac chạy macOS không thể mở trực tiếp file Windows EXE. Nếu dùng Parallels trên Apple Silicon, hãy chọn bản ARM64 bên trong Windows. Không có bản Windows x86 32-bit trong đợt phát hành này.
 
@@ -21,7 +22,7 @@ Kiểm tra kiến trúc Windows bằng PowerShell:
 [System.Runtime.InteropServices.RuntimeInformation]::OSArchitecture
 ```
 
-`Arm64` → chọn ARM64; `X64` → chọn x64.
+`Arm64` → chọn ARM64; `64 Bit` → chọn x64; `32 Bit` → chọn x32
 
 ## Tính năng
 
