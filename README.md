@@ -10,9 +10,9 @@ Dự án cung cấp giao diện tiếng Việt, nhận diện thông tin hiển 
 
 | Phiên bản | Môi trường | Link dự phòng OneDrive |
 | :--- | :--- | :--- |
-| Windows ARM64 (AArch64) | Windows 11 ARM, ví dụ Parallels trên Mac Apple Silicon | [Tải ARM64](https://1drv.ms/u/c/053633849392a133/IQACLqZH4hidRaOynnfdytAUAVRoUc_EHx2QUOXu7YPx7NY?e=ksu4gk) |
-| Windows 64 Bit (x64) | Windows 64-bit trên CPU Intel/AMD | [Tải x64](https://1drv.ms/u/c/053633849392a133/IQDB6TvFkGMKRbgGORuf3rohAQVV5nQV0r1JawVppQ5sHDk?e=XcDcDt) |
-| Windows 32 Bit (x86) | Windows 64-bit trên CPU Intel/AMD | [Tải x32](https://1drv.ms/u/c/053633849392a133/IQBOPtJB77pKT7PaXckSlzkiAfs7WkgvVT_uPKjHUiAkKgM?e=j0HtSv) |
+| Windows ARM64 (AArch64) | Windows 11 ARM, ví dụ Parallels trên Mac Apple Silicon | [Tải ARM64](https://1drv.ms/u/c/053633849392a133/IQAXHcxkQ3KqQLXaGtYJWF8QAQb5bxugfmbvbKoymNx45lw?e=C0YTu7) |
+| Windows 64 Bit (x64) | Windows 64-bit trên CPU Intel/AMD | [Tải x64](https://1drv.ms/u/c/053633849392a133/IQCSngJ9TC2DSKQ-ZHvzMaKQAbPkGZqSDDmK8Oy2b-pBqls?e=KwkdiT) |
+| Windows 32 Bit (x86) | Windows 64-bit trên CPU Intel/AMD | [Tải x32](https://1drv.ms/u/c/053633849392a133/IQApkLvjdMFkTZFgSYgXLm6PAZeCQLn9TivWtCLA68WOkPs?e=9mg3gx) |
 
 Mac chạy macOS không thể mở trực tiếp file Windows EXE. Nếu dùng Parallels trên Apple Silicon, hãy chọn bản ARM64 bên trong Windows. Không có bản Windows x86 32-bit trong đợt phát hành này.
 
